@@ -2,6 +2,12 @@
 
 > Newest information is at the TOP. Older sections further down are superseded wherever they conflict.
 
+> **11-04: COMPETITION CLOSED; repo PUBLIC at https://github.com/eeshsaxena/arc-prize-2026-arc-agi-2 (Eesh: "add to github publi").**
+> - **Final public:** S2 57868990 (v7.3p) = 34.03, S1 57830641 = 33.19, best 57675966 = 34.86. Public rank at the close 154 / 3,627 (top 1 Tufa Labs 88.06). The private result was not out on 11-04.
+> - **Picks:** the K2 rule (S2 >= 34.0) would have swapped S2 in for 57592836. Which two Eesh actually selected is not visible from the CLI. If he selected none, Kaggle auto-picks the best two public entries (57675966 + 57592836).
+> - **Repo:** `.gitignore` is an allowlist (md / py / sh / cmd / ipynb / kernel-metadata.json). It excludes data, weights, wheels, outputs, `sat_out/`, scraped web / forum text, pulled third-party notebooks and cloned repos (NVARC, TRM, duck_harness/repos). The pre-push audit found no keys or tokens, including in the embedded kit blobs. The uni-box ssh targets in this file are redacted to `<user>@<uni-box-*-ip>`; the real address is in memory. After any edit: `git add -A && git commit && git push`.
+> - **Crons:** endgame tick 7bc07559 deleted. The final-hours cron 8b06fd75 delete was declined by Eesh, so it is left as is (it only matches 11-03).
+
 > **11-01 10:41 UTC (16:11 IST): S1 LANDED 33.19 public; S2 SUBMITTED = v7.3p version 1 (ref 57868990, PENDING since 10:40:53 UTC).**
 > - **S1 (57830641, v7.3 v1): COMPLETE, public 33.19, after ~27.4 h.** Healthy (G-H >= 31.0) but 1.5-1.7 below the v7 draws (34.86 / 34.72). It is below the 34.0 pick floor, so it is not a final pick.
 > - **S2:** the poller submitted at 10:40:52 UTC, 20 min after S1 landed, and exited. Submissions used from 10-31: 2 of 3.
