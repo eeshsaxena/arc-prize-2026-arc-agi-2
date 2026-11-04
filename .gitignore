@@ -10,6 +10,7 @@
 !*.ipynb
 !kernel-metadata.json
 !.gitignore
+!LICENSE
 
 # directories that stay out entirely, even for allowlisted extensions
 .venv*/

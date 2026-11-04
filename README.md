@@ -73,6 +73,12 @@ Competition and task data, model weights, pip wheels, kernel outputs and logs, s
 repositories and all credentials. The `.gitignore` is an allowlist for code and docs. A pre-push audit scanned every file,
 including the kit blobs embedded in the kernel scripts, for keys and tokens. It also redacted private host addresses.
 
+## License
+
+The original code and notes in this repository are released under the [MIT License](LICENSE). Third-party code in it keeps
+its own license: the NVARC notebook code embedded in the hybrid kernels, the copied public notebooks under `kaggle/` and
+`reference/kernels/`, and the vLLM benchmark scripts.
+
 ## Credits
 
 - NVARC, the ARC Prize 2025 first-place solution ([github.com/1ytic/NVARC](https://github.com/1ytic/NVARC)), with its public
