@@ -1,0 +1,56 @@
+# ALLOWLIST: ignore everything, then re-include code and docs only.
+# Never commit: competition data (task JSON), model weights, wheels, caches, outputs, logs,
+# credentials (.env, kaggle.json), scraped forum text, or cloned third-party repositories.
+*
+!*/
+!*.md
+!*.py
+!*.sh
+!*.cmd
+!*.ipynb
+!kernel-metadata.json
+!.gitignore
+
+# directories that stay out entirely, even for allowlisted extensions
+.venv*/
+data-*/
+scratch-trm/
+**/__pycache__/
+**/wheelhouse*/
+**/raw/
+**/*_env/
+**/_*_env/
+
+# cloned third-party repositories (linked from README.md instead)
+reference/NVARC/
+reference/TRM/
+work_2026-10-24/gold/duck_harness/repos/
+work_2026-10-24/gold/engine/backport/tree/
+
+# credentials, always
+.env
+*.env
+kaggle.json
+**/kaggle.json
+id_*
+*.pem
+
+# third-party notebooks and sources pulled for study (credited in README.md, not redistributed)
+**/pulled*/
+**/vllm_src/
+work_2026-10-23/research/c5_verify/nb/
+**/vllm_src*/
+**/kaggle_assets/
+**/unsloth_compiled_cache/
+**/*_out/
+work_2026-10-27/sat_out/
+work_2026-10-27/forum2/web/
+work_2026-10-24/gold/engine/issues/
+work_2026-10-24/gold/engine/llamacpp/
+work_2026-10-24/gold/engine/releases/
+work_2026-10-24/gold/engine/sglang/
+work_2026-10-24/gold/engine/src/
+work_2026-10-24/gold/duck_harness/web/
+**/*.orig_*
+**/out/
+**/out2/
