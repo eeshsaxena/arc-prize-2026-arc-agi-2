@@ -11,6 +11,7 @@
 !kernel-metadata.json
 !.gitignore
 !LICENSE
+!docs/images/*.png
 
 # directories that stay out entirely, even for allowlisted extensions
 .venv*/

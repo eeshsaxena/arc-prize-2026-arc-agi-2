@@ -1,5 +1,10 @@
 # ARC Prize 2026 (ARC-AGI-2, Kaggle): working repository
 
+![NVARC for 420 minutes, then Qwen3.8-27B on the outputs NVARC is unsure about](docs/images/cover_pipeline.png)
+
+**Final result: 166th of 3,543 on the private leaderboard (28.06, silver range).** The solution write-up is in
+[SOLUTION.md](SOLUTION.md). What the top teams did, from their write-ups, is in [FORUM_INSIGHTS.md](FORUM_INSIGHTS.md).
+
 Working folder for the [ARC Prize 2026 / ARC-AGI-2](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2) code
 competition: solve 240 unseen ARC-AGI-2 tasks offline in one 12 h run on 4x NVIDIA L4, two attempts per test output.
 This repository holds **code and notes only**: kernel builders, the Kaggle stage scripts, gates and tests, the submission
@@ -8,18 +13,22 @@ driver, research write-ups and the running handoff log. Data, model weights, ker
 
 ## Result
 
-| Submission | Kernel | What changed | Public |
-|---|---|---|---|
-| 56179362 | v2 | NVARC 4xL4 reproduction, incremental-flush robustness | 30.14 |
-| 56908332 | v3 | cheap-first queue, bounded leftover pass | 28.06 |
-| 56925036 | v4h hybrid v3 | NVARC 330 min + Qwen3.8-27B (MTP, forced commit) on low-confidence outputs | 31.53 |
-| 57568191 | v4b v5 | stage-2 context overflow fix; NVARC 420 min + Qwen3.8-27B, 60K cap, max-len 81,920, route < 3 votes | 34.44 |
-| 57592836 | v4b v7 | v5 + storage insurance + 3-vote merge | 34.72 |
-| **57675966** | v4b v7, draw 2 | same config as 57592836, second draw | **34.86** |
-| 57830641 | v7.3 | v7 + route r1 + inline commit (thinking budget) | 33.19 |
-| 57868990 | v7.3p | v7.3 + competition path resolved at run time | 34.03 |
+| Submission | Kernel | What changed | Public | Private |
+|---|---|---|---|---|
+| 56179362 | v2 | NVARC 4xL4 reproduction, incremental-flush robustness | 30.14 | 22.92 |
+| 56908332 | v3 | cheap-first queue, bounded leftover pass | 28.06 | 22.08 |
+| 56925036 | v4h hybrid v3 | NVARC 330 min + Qwen3.8-27B (MTP, forced commit) on low-confidence outputs | 31.53 | 25.14 |
+| 57568191 | v4b v5 | stage-2 context overflow fix; NVARC 420 min + Qwen3.8-27B, 60K cap, max-len 81,920, route < 3 votes | 34.44 | 28.75 |
+| **57592836** | v4b v7 | v5 + storage insurance + 3-vote merge | 34.72 | **28.06 (final)** |
+| 57675966 | v4b v7, draw 2 | same config as 57592836, second draw | **34.86** | 24.72 |
+| 57830641 | v7.3 | v7 + route r1 + inline commit (thinking budget) | 33.19 | 26.81 |
+| 57868990 | v7.3p | v7.3 + competition path resolved at run time | 34.03 | 25.97 |
 
-**Public rank at the close: 154 / 3,627** (best entry 34.86). The private result was not out when this was pushed.
+**Private: 166th of 3,543 (28.06, inside the silver range).** Public: 152nd of 3,543 on the final public leaderboard
+(best entry 34.86). Every entry lost 5.7 to 10.1 points from public to private, and two runs of the same v7 notebook
+differed by 3.3 points on private.
+
+![Public and private score of every submission](docs/images/results_public_private.png)
 
 ## Final pipeline (v4b v7)
 
@@ -52,6 +61,8 @@ silently overflowing the model context. The plan and the evidence are in `work_2
 
 ## Layout
 
+- `SOLUTION.md`: the solution write-up. `FORUM_INSIGHTS.md`: notes on the top teams' write-ups.
+- `docs/images/`: the figures, made by `docs/make_figs.py`.
 - `HANDOFF.md`: running handoff log, newest block first (start here). The top entries are the endgame and its submission policy.
 - `PLAN.md`, `RESEARCH.md`, `SUBMISSION.md`: September plan, literature notes and the first submission recipe.
 - `arc/`, `tools/`, `datagen/`, `run_baseline.py`, `analyze.py`: early work, including the symbolic engine, a two-arm candidate
