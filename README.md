@@ -2,8 +2,9 @@
 
 ![NVARC for 420 minutes, then Qwen3.8-27B on the outputs NVARC is unsure about](docs/images/cover_pipeline.png)
 
-**Final result: 166th of 3,543 on the private leaderboard (28.06, silver range).** The solution write-up is in
-[SOLUTION.md](SOLUTION.md). What the top teams did, from their write-ups, is in [FORUM_INSIGHTS.md](FORUM_INSIGHTS.md).
+**Final result: 166th of 3,543 on the private leaderboard (28.06, silver medal).** The solution write-up is in
+[SOLUTION.md](SOLUTION.md) and on Kaggle as
+[166th place (silver): NVARC first, Qwen3.8-27B on the outputs NVARC doubts](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/writeups/166th-place-silver-nvarc-first-qwen3-8-27b-on). What the top teams did, from their write-ups, is in [FORUM_INSIGHTS.md](FORUM_INSIGHTS.md).
 
 Working folder for the [ARC Prize 2026 / ARC-AGI-2](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2) code
 competition: solve 240 unseen ARC-AGI-2 tasks offline in one 12 h run on 4x NVIDIA L4, two attempts per test output.

@@ -7,7 +7,8 @@ I finished **166th of 3,543 on the private leaderboard** with 28.06, inside the 
 [the GitHub repository](https://github.com/eeshsaxena/arc-prize-2026-arc-agi-2): the notebook builder, the stage
 scripts, the tests and a long research log.
 
-This write-up explains what I built, the one bug fix that mattered more than any idea, what didn't work, and what I
+This write-up is also [posted on Kaggle](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/writeups/166th-place-silver-nvarc-first-qwen3-8-27b-on),
+linked to my leaderboard entry. It explains what I built, the one bug fix that mattered more than any idea, what didn't work, and what I
 learned from reading the top solutions after the deadline.
 
 ## The idea in one paragraph
